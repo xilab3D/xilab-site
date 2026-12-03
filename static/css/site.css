@@ -211,6 +211,9 @@ ul.dots li::marker{color:var(--orange)}
 .pk-exp{color:var(--ink)!important;background:var(--cream);border-radius:8px;padding:8px 12px;font-size:16px}
 .pk-exp b{font-family:var(--display);color:var(--orange-ink)}
 .packs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tiers{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.tiers li{background:var(--bg);border-radius:999px;padding:8px 16px;font-size:16px}
+.tiers b{color:var(--orange-ink);font-family:var(--display)}
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:34px}
 .duo .card p{margin-top:6px}
 .pay-h{font-size:20px;margin:0 0 14px}
