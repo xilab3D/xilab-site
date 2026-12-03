@@ -457,8 +457,11 @@ a.btn{display:inline-block}
 .tool-main>.btn{grid-column:2;grid-row:4;justify-self:start}
 @media (max-width:900px){.tool-main{grid-template-columns:minmax(0,1fr);padding:24px}.tool-main>*{grid-column:1!important;grid-row:auto!important}}
 
-/* Bouton Espace client dans le menu */
-nav.main a.nav-client{display:inline-flex;align-items:center;gap:7px;margin-left:8px;border:1.5px solid var(--orange);color:var(--orange-ink);font-weight:700}
-nav.main a.nav-client:hover{background:var(--orange);color:#1C1C1F}
-nav.main a.nav-client[aria-current="page"]{background:var(--orange);color:#1C1C1F}
+/* Bouton Espace client dans le menu : fond anthracite, cadenas orange ; orange au survol et sur sa page */
+nav.main a.nav-client{display:inline-flex;align-items:center;gap:7px;margin-left:8px;background:#26262A;color:#FFFFFF;border:1.5px solid #26262A;font-weight:700}
+nav.main a.nav-client svg{color:var(--orange)}
+nav.main a.nav-client:hover,nav.main a.nav-client[aria-current="page"]{background:var(--orange);border-color:var(--orange);color:#1C1C1F}
+nav.main a.nav-client:hover svg,nav.main a.nav-client[aria-current="page"] svg{color:#1C1C1F}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) nav.main a.nav-client:not([aria-current="page"]):not(:hover){background:#3A3A40;border-color:#3A3A40}}
+:root[data-theme="dark"] nav.main a.nav-client:not([aria-current="page"]):not(:hover){background:#3A3A40;border-color:#3A3A40}
 @media (max-width:900px){nav.main a.nav-client{margin-left:0;margin-top:6px;justify-content:center}}
